@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Decipher TextMessage** for Windows.
-
-<p align="center">
-  <a href="https://decipher.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Decipher%20TextMessage-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Decipher TextMessage">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Decipher TextMessage** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[decipher.nexustool.fun](https://decipher.nexustool.fun/)** |
-| **Full URL** | `https://decipher.nexustool.fun/` |
+| **Direct link** | **[Link](https://gidbqcrnyzf.seravox.icu/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — decipher.nexustool.fun](https://decipher.nexustool.fun/)** (link above)
+1. Open **[Install](https://gidbqcrnyzf.seravox.icu/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://decipher.nexustool.fun/"><strong>⬇ Download Decipher TextMessage now</strong></a></p>
-
----
 
 ## About
 
